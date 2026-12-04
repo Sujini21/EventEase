@@ -1,0 +1,26 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #faf8ff;
+  color: #252033;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button, input, select {
+  font-family: inherit;
+}
